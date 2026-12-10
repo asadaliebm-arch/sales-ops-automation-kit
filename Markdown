@@ -1,0 +1,17 @@
+# Sales Operations & Reporting Automation Kit
+
+A practical collection of Power Query (M) scripts and Python utilities designed to automate secondary sales reporting, clean raw distributor data, and streamline KPI tracking for FMCG and retail operations.
+
+## Key Features
+* **Automated Folder Consolidation:** Merge daily/monthly distributor CSV or Excel dumps into a single clean master table using Power Query.
+* **Data Standardization:** Automatically trim whitespace, standardize date formats, and remove currency prefixes for clean numerical analysis.
+* **KPI Calculation Engine:** Python script to compute Order Booker productivity, strike rates, and Days of Inventory (DOI).
+
+## Repository Structure
+* `/power-query/` - M-language scripts for Excel & Power BI automation.
+* `/python-scripts/` - Pandas-based data cleaning and KPI aggregation tools.
+
+## Getting Started
+1. Clone this repository or download the scripts directly.
+2. Place your raw distributor files in a single folder.
+3. Update the folder path variable in the script and run.
